@@ -1,0 +1,12 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-ACCESS
++rwc
+-COVERAGE
+all
+-COVDUT
+verif_top
+-COVFILE
+./cov_files/cov_cmd.cf

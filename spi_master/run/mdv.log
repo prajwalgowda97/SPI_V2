@@ -1,0 +1,20 @@
+[INFO ] 2023-06-13 15:32:07,798 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 40125
+[INFO ] 2023-06-13 15:35:59,039 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 38616
+[ERROR] 2023-06-13 15:35:59,834 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-2] - 0utput directory ./cov_report_html already exists, and will not be overwritten. Use the '-overwrite' option to overwrite the existing directory, or specify a different directory name with the -out option, and rerun the command.
+[INFO ] 2023-06-13 15:36:30,818 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 44068
+[INFO ] 2023-06-21 10:59:54,950 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 33230
+[ERROR] 2023-06-21 10:59:55,694 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-2] - 0utput directory ./cov_report_html already exists, and will not be overwritten. Use the '-overwrite' option to overwrite the existing directory, or specify a different directory name with the -out option, and rerun the command.
+[INFO ] 2023-06-21 11:00:52,159 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 44609
+[INFO ] 2023-02-10 04:06:33,215 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 33264
+[ERROR] 2023-02-10 04:06:34,978 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-3] - 0utput directory ./cov_report_html already exists, and will not be overwritten. Use the '-overwrite' option to overwrite the existing directory, or specify a different directory name with the -out option, and rerun the command.
+[INFO ] 2023-02-10 04:09:32,092 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 39720
+[INFO ] 2023-02-10 04:10:13,950 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 34177
+[INFO ] 2023-02-14 19:52:06,798 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 41186
+[ERROR] 2023-02-14 19:52:08,450 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-2] - 0utput directory ./cov_report_html already exists, and will not be overwritten. Use the '-overwrite' option to overwrite the existing directory, or specify a different directory name with the -out option, and rerun the command.
+[INFO ] 2023-02-14 20:06:36,682 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 39806
+[INFO ] 2023-02-14 20:07:33,214 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 34580
+[FATAL] 2026-01-29 11:07:47,967 [com.cadence.system] [main] - Failed - (LMF-03513): License call failed for feature Affirma_sim_analysis_env, version 15.2 and quantity 1. The license server search path is defined as 5280@rbcadence&5280@rbcadence. The FLEXnet error message is as follows,
+FLEXnet ERROR(-513, 7006, 0): Error List Returned (-513,7006) ; Clock difference too large between client and license server system (-34,3027) ; Clock difference too large between client and license server system (-34,3027) 
+
+Run 'lic_error LMF-03513' for more information.
+[INFO ] 2026-01-29 11:09:31,005 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 43452

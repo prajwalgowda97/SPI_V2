@@ -1,0 +1,22 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-access
++rwc
+-f
+./verif_compile_list.f
++UVM_TESTNAME=random_test
+-coverage
+all
+-covdut
+verif_top
+-covworkdir
+/cov_work
+-covoverwrite
+-covfile
+./cov_files/cov_cmd.cf
+-uvmhome
+CDNS-1.1d
+-seed
+25

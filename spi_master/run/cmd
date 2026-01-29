@@ -1,0 +1,30 @@
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=data_in_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 1
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=data_in_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 2
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=data_in_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 3
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=data_in_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 4
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=data_in_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 5
+
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reset_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 6
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reset_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 7
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reset_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 8
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reset_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 9
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reset_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 10
+
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reception_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 11
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reception_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 12
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reception_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 13
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reception_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 14
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=reception_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 15
+
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=transmission_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 16
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=transmission_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 17
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=transmission_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 18
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=transmission_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 19
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=transmission_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 20
+
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=random_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 21
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=random_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 22
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=random_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 23
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=random_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 24
+xrun -access +rwc -f ./verif_compile_list.f +UVM_TESTNAME=random_test -coverage all -covdut verif_top -covworkdir /cov_work -covoverwrite -covfile ./cov_files/cov_cmd.cf -uvmhome CDNS-1.1d -seed 25
+

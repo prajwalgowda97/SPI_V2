@@ -1,0 +1,625 @@
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+<> User: vvtrainee20
+
+Host: compute-srv4.eda.atme.in
+
+Report date: Tue 14 Feb 2023 20:06:38 IST
+
+Report options: -detail -text -out cov_report.txt -all
+
+Coverage database path: /home/vvtrainee20/Desktop/Yoganarasimha/spi_project/spi_master/run/cov_work/scope/cov_merged_output
+
+Coverage model files: /home/vvtrainee20/Desktop/Yoganarasimha/spi_project/spi_master/run/cov_work/scope/cov_merged_output/icc_448d051b_48cbd5f2.ucm
+
+Coverage data files: /home/vvtrainee20/Desktop/Yoganarasimha/spi_project/spi_master/run/cov_work/scope/cov_merged_output/icc_448d051b_48cbd5f2.ucd
+
+CCF files:  /home/sgeuser33/Documents/office/IP/SPI/spi master/run/cov_files/cov_cmd.cf
+    set_covergroup -new_instance_reporting
+    set_covergroup -per_instance_default_one
+    set_implicit_block_scoring -off
+    set_assign_scoring
+    set_expr_scoring -all
+    select_functional
+
+
+Coverage database date: Tue 13 Jun 2023 15:34:31 IST
+
+*** There were no refinement files applied ***
+
+# Note: A few exclude/unexclude commands were executed before 
+# generating the HTML report. Those commands, though considered 
+# while generating the report, are not listed here.
+
+ <>
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+
+Coverage Table Legend
+---------------------
+  EXCL       excluded using refinement rule
+  P-EXCL     excluded from parent
+  U-EXCL     excluded and unreachable by IEV
+  T-EXCL     excluded from type
+  S-EXCL     smart excluded using refinement rule
+  EXCL(S)    smart indirect excluded
+  EMPTY      all children are excluded
+  CONST      marked constant during simulation
+  IGN        marked ignored during simulation
+  UNG        marked ungradeable during simulation
+  DES        marked deselected during simulation
+  UNR        marked unreachable by IEV
+  UNG-Expr   expression marked ungradeable during simulation
+  UNG-Toggle toggle marked ungradeable during simulation
+
+
+Covered+Uncovered+Excluded+UNR Block Detail Report, Instance Based
+==================================================================
+
+Instance name: verif_top
+Type name: verif_top
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/top/verif_top.sv
+Number of covered blocks: 11 of 11
+Number of uncovered blocks: 0 of 11
+Number of excluded blocks: 0
+Number of unreachable blocks: 0
+
+Count  Block Line  Kind                 Origin Source Code                    
+------------------------------------------------------------------------------
+1      1     19    code block           18     begin                          
+1      2     22    code block           21     begin                          
+1      3     23    code block           23     #off_time clk = 1;             
+1      4     24    code block           24     #on_time clk  = 0;             
+1      5     29    code block           28     begin                          
+1      6     32    code block           31     begin                          
+1      7     33    code block           33     #(off_time*2) mclk = 1;        
+1      8     34    code block           34     #(on_time*2)  mclk  = 0;       
+1      9     45    code block           45     initial begin                  
+1      10    49    code block           49     run_test("base_test");         
+1      11    53    code block           53     initial begin                  
+
+Instance name: verif_top.DUT
+Type name: spi_master
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/spi_master.v
+Number of covered blocks: 39 of 39
+Number of uncovered blocks: 0 of 39
+Number of excluded blocks: 0
+Number of unreachable blocks: 0
+
+Count  Block Line  Kind                 Origin Source Code                    
+------------------------------------------------------------------------------
+1      1     26    code block           26     assign cpol=(mode==2'd2 || mode==2'd3); 
+1      2     27    code block           27     assign cpha=(mode==2'd1 || mode==2'd3); 
+1      3     28    code block           28     assign miso_d=miso;            
+1      4     29    code block           29     assign mosi=mosi_q;            
+1      5     30    code block           30     assign sclk=ss?cpol:mclk;      
+1      6     31    code block           31     assign mclk=(cpha^cpol)?~i_clk:i_clk; 
+1      7     32    code block           32     assign ss=!empty?1'b0:1'b1;    
+1      8     35    code block           34     begin                          
+1      9     37    true part of         36     begin                          
+1      10    41    false part of        36     begin                          
+1      11    46    code block           45     begin                          
+1      12    48    true part of         47     empty<=1'b1;                   
+1      13    50    false part of        47     begin                          
+1      14    52    true part of         51     empty<=1'b0;                   
+1      15    54    false part of        51     empty<=1'b1;                   
+1      16    59    code block           58     begin                          
+1      17    61    true part of         60     begin                          
+1      18    68    false part of        60     begin                          
+1      19    70    true part of         69     begin                          
+1      20    75    false part of        69     begin                          
+1      21    77    true part of         76     begin                          
+1      22    81    true part of         80     begin                          
+1      23    86    false part of        80     begin                          
+1      24    92    false part of        76     begin                          
+1      25    102   code block           101    begin                          
+1      26    104   true part of         103    begin                          
+1      27    110   false part of        103    begin                          
+1      28    112   true part of         111    begin                          
+1      29    116   true part of         115    tx_done<=1'b1;                 
+1      30    118   false part of        115    tx_done<=1'b0;                 
+1      31    121   false part of        111    begin                          
+1      32    130   code block           129    begin                          
+1      33    132   true part of         131    begin                          
+1      34    136   false part of        131    begin                          
+1      35    138   true part of         137    data_out<=sr;                  
+1      36    140   false part of        137    data_out<=data_out;            
+1      37    145   code block           144    begin                          
+1      38    147   true part of         146    begin                          
+1      39    152   false part of        146    begin                          
+
+Covered+Uncovered+Excluded+UNR Expression Detail Report, Instance Based
+=======================================================================
+
+Expression coverage Table Legend
+---------------------
+  -      don't care
+  e      event for event-or expressions
+  O (odd), E (even), B (both), X (not scored),
+         I (marked ignore) for parity trees
+  Y (covered), N (not covered), C (constant), 
+  P (one or more inputs for this bit have been padded) for vector scoring, 
+  d=== , b=== shows which bit differs in vector scoring 
+  rval   Resulting value of the expression for coverage purposes given
+         the input values
+  <-n->  Shows the n-th term composition
+
+
+Instance name: verif_top.DUT
+Type name: spi_master
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/spi_master.v
+Number of covered expressions: 44 of 44
+Number of uncovered expressions: 0 of 44
+Number of excluded expressions: 20
+Number of unreachable expressions: 0
+
+index  | grade         | line   | expression                                         
+-------------------------------------------------------------------------------------
+1.1    | 100.00% (1/1/2) | 26     | (mode == 2'd2) || (mode == 2'd3)                   
+1.2    | 100.00% (1/1/1) | 26     | (mode == 2'd2)                                     
+1.3    | 100.00% (1/1/1) | 26     | (mode == 2'd3)                                     
+2.1    | 100.00% (1/1/2) | 27     | (mode == 2'd1) || (mode == 2'd3)                   
+2.2    | 100.00% (1/1/1) | 27     | (mode == 2'd1)                                     
+2.3    | 100.00% (1/1/1) | 27     | (mode == 2'd3)                                     
+3.1    | P-EXCL        | 30     | ss ? cpol : mclk                                   
+4.1    | P-EXCL        | 31     | (cpha ^ cpol) ? (~ i_clk) : i_clk                  
+5.1    | 100.00% (2/2) | 32     | (! empty) ? 1'b0 : 1'b1                            
+6.1    | 100.00% (2/2) | 36     | ! rst                                              
+7.1    | 100.00% (2/2) | 42     | ~ i_clk                                            
+8.1    | 100.00% (2/2) | 47     | ! rst                                              
+9.1    | 100.00% (3/3) | 51     | load || tx_del                                     
+10.1   | 100.00% (2/2) | 60     | ! rst                                              
+11.1   | 100.00% (3/3) | 69     | tx_del && empty                                    
+12.1   | 100.00% (2/2) | 76     | ! ss                                               
+13.1   | 100.00% (2/2) | 80     | rx_count == 4'd7                                   
+14.1   | 100.00% (2/2) | 103    | ! rst                                              
+15.1   | 100.00% (2/2) | 111    | ! ss                                               
+16.1   | 100.00% (2/2) | 115    | tx_count == 3'd7                                   
+17.1   | 100.00% (2/2) | 131    | ! rst                                              
+18.1   | 100.00% (3/3) | 137    | (rx_count == 4'd8) && (! rx_e)                     
+18.2   | 100.00% (2/2) | 137    | (rx_count == 4'd8)                                 
+19.1   | 100.00% (2/2) | 146    | ! rst                                              
+20.1   | 100.00% (3/3) | 154    | tx_ready & (~ txr_del)                             
+
+index: 1.1 grade: 100.00% (1/1/2) line: 26 source: assign cpol=(mode==2'd2 || mode==2'd3);
+
+(mode == 2'd2) || (mode == 2'd3)
+<-----1------>    <-----2------>
+
+index     | hit   | <1> <2> 
+---------------------------- '||'
+1.1.1     | CONST | 1   -   
+1.1.2     | CONST | -   1   
+1.1.3     | 1     | 0   0   
+
+index: 1.2 grade: 100.00% (1/1/1) line: 26 source: assign cpol=(mode==2'd2 || mode==2'd3);
+
+(mode == 2'd2)
+ <3->    <4->
+
+index     | hit   | <3>   <4>   
+-------------------------------- '=='
+1.2.1     | CONST | lhs == rhs  
+1.2.2     | 1     | lhs != rhs  
+
+index: 1.3 grade: 100.00% (1/1/1) line: 26 source: assign cpol=(mode==2'd2 || mode==2'd3);
+
+(mode == 2'd3)
+ <5->    <6->
+
+index     | hit   | <5>   <6>   
+-------------------------------- '=='
+1.3.1     | CONST | lhs == rhs  
+1.3.2     | 1     | lhs != rhs  
+
+index: 2.1 grade: 100.00% (1/1/2) line: 27 source: assign cpha=(mode==2'd1 || mode==2'd3);
+
+(mode == 2'd1) || (mode == 2'd3)
+<-----1------>    <-----2------>
+
+index     | hit   | <1> <2> 
+---------------------------- '||'
+2.1.1     | CONST | 1   -   
+2.1.2     | CONST | -   1   
+2.1.3     | 1     | 0   0   
+
+index: 2.2 grade: 100.00% (1/1/1) line: 27 source: assign cpha=(mode==2'd1 || mode==2'd3);
+
+(mode == 2'd1)
+ <3->    <4->
+
+index     | hit   | <3>   <4>   
+-------------------------------- '=='
+2.2.1     | CONST | lhs == rhs  
+2.2.2     | 1     | lhs != rhs  
+
+index: 2.3 grade: 100.00% (1/1/1) line: 27 source: assign cpha=(mode==2'd1 || mode==2'd3);
+
+(mode == 2'd3)
+ <5->    <6->
+
+index     | hit   | <5>   <6>   
+-------------------------------- '=='
+2.3.1     | CONST | lhs == rhs  
+2.3.2     | 1     | lhs != rhs  
+
+index: 3.1 grade: P-EXCL line: 30 source: assign sclk=ss?cpol:mclk;
+
+ss ? cpol : mclk
+<1>  <2->   <3->
+
+index     | hit   | rval | <1> <2> <3> 
+---------------------------------------
+3.1.1     | P-EXCL | 1    | 0   -   1   
+3.1.2     | P-EXCL | 1    | 1   1   -   
+3.1.3     | P-EXCL | 0    | 0   -   0   
+3.1.4     | P-EXCL | 0    | 1   0   -   
+
+index: 4.1 grade: P-EXCL line: 31 source: assign mclk=(cpha^cpol)?~i_clk:i_clk;
+
+(cpha ^ cpol) ? (~ i_clk) : i_clk
+ <1->   <2->       <-3->
+
+index     | hit   | rval | <1> <2> <3> 
+---------------------------------------
+4.1.1     | P-EXCL | 1    | 1   0   0   
+4.1.2     | P-EXCL | 1    | 0   1   0   
+4.1.3     | P-EXCL | 1    | 0   0   1   
+4.1.4     | P-EXCL | 1    | 1   1   1   
+4.1.5     | P-EXCL | 0    | 0   0   0   
+4.1.6     | P-EXCL | 0    | 1   1   0   
+4.1.7     | P-EXCL | 0    | 1   0   1   
+4.1.8     | P-EXCL | 0    | 0   1   1   
+
+index: 5.1 grade: 100.00% (2/2) line: 32 source: assign ss=!empty?1'b0:1'b1;
+
+(! empty) ? 1'b0 : 1'b1
+   <-1->
+
+index     | hit   | rval | <1> 
+-------------------------------
+5.1.1     | 1     | 1    | 1   
+5.1.2     | 1     | 0    | 0   
+
+index: 6.1 grade: 100.00% (2/2) line: 36 source: if(!rst)
+
+! rst
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+6.1.1     | 1     | 1   
+6.1.2     | 1     | 0   
+
+index: 7.1 grade: 100.00% (2/2) line: 42 source: i_clk<=~i_clk;
+
+~ i_clk
+  <-1->
+
+index     | hit   | <1> 
+------------------------ '~'
+7.1.1     | 1     | 1   
+7.1.2     | 1     | 0   
+
+index: 8.1 grade: 100.00% (2/2) line: 47 source: if(!rst)
+
+! rst
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+8.1.1     | 1     | 1   
+8.1.2     | 1     | 0   
+
+index: 9.1 grade: 100.00% (3/3) line: 51 source: if(load || tx_del)
+
+load || tx_del
+<1->    <-2-->
+
+index     | hit   | <1> <2> 
+---------------------------- '||'
+9.1.1     | 1     | 1   -   
+9.1.2     | 1     | -   1   
+9.1.3     | 1     | 0   0   
+
+index: 10.1 grade: 100.00% (2/2) line: 60 source: if(!rst)
+
+! rst
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+10.1.1    | 1     | 1   
+10.1.2    | 1     | 0   
+
+index: 11.1 grade: 100.00% (3/3) line: 69 source: if(tx_del && empty)
+
+tx_del && empty
+<-1-->    <-2->
+
+index     | hit   | <1> <2> 
+---------------------------- '&&'
+11.1.1    | 1     | 0   -   
+11.1.2    | 1     | -   0   
+11.1.3    | 1     | 1   1   
+
+index: 12.1 grade: 100.00% (2/2) line: 76 source: if(!ss)
+
+! ss
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+12.1.1    | 1     | 1   
+12.1.2    | 1     | 0   
+
+index: 13.1 grade: 100.00% (2/2) line: 80 source: if(rx_count==4'd7)
+
+rx_count == 4'd7
+<--1--->    <2->
+
+index     | hit   | <1>   <2>   
+-------------------------------- '=='
+13.1.1    | 1     | lhs == rhs  
+13.1.2    | 1     | lhs != rhs  
+
+index: 14.1 grade: 100.00% (2/2) line: 103 source: if(!rst)
+
+! rst
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+14.1.1    | 1     | 1   
+14.1.2    | 1     | 0   
+
+index: 15.1 grade: 100.00% (2/2) line: 111 source: if(!ss)
+
+! ss
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+15.1.1    | 1     | 1   
+15.1.2    | 1     | 0   
+
+index: 16.1 grade: 100.00% (2/2) line: 115 source: if(tx_count==3'd7)
+
+tx_count == 3'd7
+<--1--->    <2->
+
+index     | hit   | <1>   <2>   
+-------------------------------- '=='
+16.1.1    | 1     | lhs == rhs  
+16.1.2    | 1     | lhs != rhs  
+
+index: 17.1 grade: 100.00% (2/2) line: 131 source: if(!rst)
+
+! rst
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+17.1.1    | 1     | 1   
+17.1.2    | 1     | 0   
+
+index: 18.1 grade: 100.00% (3/3) line: 137 source: if(rx_count==4'd8 && !rx_e)
+
+(rx_count == 4'd8) && (! rx_e)
+<-------1-------->       <2->
+
+index     | hit   | rval | <1> <2> 
+-----------------------------------
+18.1.1    | 1     | 1    | 1   0   
+18.1.2    | 1     | 0    | -   1   
+18.1.3    | 1     | 0    | 0   -   
+
+index: 18.2 grade: 100.00% (2/2) line: 137 source: if(rx_count==4'd8 && !rx_e)
+
+(rx_count == 4'd8)
+ <--3--->    <4->
+
+index     | hit   | <3>   <4>   
+-------------------------------- '=='
+18.2.1    | 1     | lhs == rhs  
+18.2.2    | 1     | lhs != rhs  
+
+index: 19.1 grade: 100.00% (2/2) line: 146 source: if(!rst)
+
+! rst
+  <1>
+
+index     | hit   | <1> 
+------------------------ '!'
+19.1.1    | 1     | 1   
+19.1.2    | 1     | 0   
+
+index: 20.1 grade: 100.00% (3/3) line: 154 source: tx_del <= tx_ready & ~txr_del;
+
+tx_ready & (~ txr_del)
+<--1--->      <--2-->
+
+index     | hit   | rval | <1> <2> 
+-----------------------------------
+20.1.1    | 1     | 1    | 1   0   
+20.1.2    | 1     | 0    | -   1   
+20.1.3    | 1     | 0    | 0   -   
+
+
+Covered+Uncovered+Excluded+UNR Toggle Detail Report, Instance Based
+===================================================================
+
+Instance name: verif_top
+Type name: verif_top
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/top/verif_top.sv
+Number of covered signal bits: 2 of 2
+Number of uncovered signal bits: 0 of 2
+Number of excluded signal bits: 0
+Number of unreachable signal bits: 0
+Number of signal bits partially toggled(rise): 0 of 2
+Number of signal bits partially toggled(fall): 0 of 2
+
+Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
+-----------------------------------------------------------
+1          1          1          clk                       
+1          1          1          mclk                      
+
+Instance name: verif_top.interface_inst
+Type name: interface_tb
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/agent/interface_tb.sv
+Number of covered signal bits: 27 of 27
+Number of uncovered signal bits: 0 of 27
+Number of excluded signal bits: 0
+Number of unreachable signal bits: 0
+Number of signal bits partially toggled(rise): 0 of 27
+Number of signal bits partially toggled(fall): 0 of 27
+
+Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
+-----------------------------------------------------------
+1          1          1          clk                       
+1          1          1          mclk                      
+1          1          1          rst                       
+1          1          1          data_in[7]                
+1          1          1          data_in[6]                
+1          1          1          data_in[5]                
+1          1          1          data_in[4]                
+1          1          1          data_in[3]                
+1          1          1          data_in[2]                
+1          1          1          data_in[1]                
+1          1          1          data_in[0]                
+1          1          1          miso                      
+1          1          1          tx_ready                  
+1          1          1          rx_e                      
+1          1          1          data_out[7]               
+1          1          1          data_out[6]               
+1          1          1          data_out[5]               
+1          1          1          data_out[4]               
+1          1          1          data_out[3]               
+1          1          1          data_out[2]               
+1          1          1          data_out[1]               
+1          1          1          data_out[0]               
+1          1          1          mosi                      
+1          1          1          rx_done                   
+1          1          1          tx_done                   
+1          1          1          ss                        
+1          1          1          sclk                      
+
+Instance name: verif_top.DUT
+Type name: spi_master
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/spi_master.v
+Number of covered signal bits: 49 of 49
+Number of uncovered signal bits: 0 of 49
+Number of excluded signal bits: 2
+Number of unreachable signal bits: 0
+Number of signal bits partially toggled(rise): 0 of 49
+Number of signal bits partially toggled(fall): 0 of 49
+
+Hit(Full)  Hit(Rise)  Hit(Fall)  Signal                    
+-----------------------------------------------------------
+1          1          1          clk                       
+1          1          1          rst                       
+1          1          1          tx_ready                  
+1          1          1          miso                      
+1          1          1          data_in[7]                
+1          1          1          data_in[6]                
+1          1          1          data_in[5]                
+1          1          1          data_in[4]                
+1          1          1          data_in[3]                
+1          1          1          data_in[2]                
+1          1          1          data_in[1]                
+1          1          1          data_in[0]                
+1          1          1          rx_e                      
+1          1          1          sclk                      
+1          1          1          mosi                      
+1          1          1          ss                        
+1          1          1          data_out[7]               
+1          1          1          data_out[6]               
+1          1          1          data_out[5]               
+1          1          1          data_out[4]               
+1          1          1          data_out[3]               
+1          1          1          data_out[2]               
+1          1          1          data_out[1]               
+1          1          1          data_out[0]               
+1          1          1          tx_done                   
+1          1          1          rx_done                   
+1          1          1          i_clk                     
+EXCL       EXCL       EXCL       cpol                      
+EXCL       EXCL       EXCL       cpha                      
+1          1          1          tx_count[2]               
+1          1          1          tx_count[1]               
+1          1          1          tx_count[0]               
+1          1          1          rx_count[3]               
+1          1          1          rx_count[2]               
+1          1          1          rx_count[1]               
+1          1          1          rx_count[0]               
+1          1          1          miso_d                    
+1          1          1          mosi_q                    
+1          1          1          sr[7]                     
+1          1          1          sr[6]                     
+1          1          1          sr[5]                     
+1          1          1          sr[4]                     
+1          1          1          sr[3]                     
+1          1          1          sr[2]                     
+1          1          1          sr[1]                     
+1          1          1          sr[0]                     
+1          1          1          mclk                      
+1          1          1          txr_del                   
+1          1          1          tx_del                    
+1          1          1          empty                     
+1          1          1          load                      
+
+Covered+Uncovered+Excluded+UNR Fsm Detail Report, Instance Based
+================================================================
+
+Covered+Uncovered+Excluded+UNR Assertion Detail Report, Instance Based
+======================================================================
+
+Covered+Uncovered+Excluded+UNR CoverGroup Detail Report, Instance Based
+=======================================================================
+
+Instance name: uvm_pkg.uvm_test_top.env_inst.coverage_func_inst
+Type name: pkg
+File name: /home/sgeuser33/Documents/office/IP/SPI/spi master/top/pkg.sv
+Include Files:
+    /home/sgeuser33/Documents/office/IP/SPI/spi master/env/coverage_tb.sv
+Number of covered cover bins: 29 of 29
+Number of uncovered cover bins: 0 of 29
+Number of excluded cover bins: 0
+
+Name                           Average, Covered Grade         Line  Source Code                    
+---------------------------------------------------------------------------------------------------
+covgroup_spi_master            100.00%, 100.00% (29/29)       24 (coverage_tb.sv) covergroup covgroup_spi_master; 
+|--RST                         100.00% (2/2)                  26 (coverage_tb.sv) RST : coverpoint rst  //1 bit  
+| |--bin_value_0               100.00% (6514/1)               27 (coverage_tb.sv) { bins bin_value_0 = {0};      
+| |--bin_value_1               100.00% (36036/1)              28 (coverage_tb.sv) bins bin_value_1 = {1};        
+|--TX_READY                    100.00% (2/2)                  31 (coverage_tb.sv) TX_READY : coverpoint tx_ready  //1 bit 
+| |--bin_value_0               100.00% (20859/1)              32 (coverage_tb.sv) { bins bin_value_0 = {0};      
+| |--bin_value_1               100.00% (21691/1)              33 (coverage_tb.sv) bins bin_value_1 = {1};        
+|--RX_E                        100.00% (2/2)                  36 (coverage_tb.sv) RX_E : coverpoint rx_e  //1 bit 
+| |--bin_value_0               100.00% (21399/1)              37 (coverage_tb.sv) { bins bin_value_0 = {0};      
+| |--bin_value_1               100.00% (21151/1)              38 (coverage_tb.sv) bins bin_value_1 = {1};        
+|--MISO                        100.00% (2/2)                  41 (coverage_tb.sv) MISO : coverpoint miso  //1 bit 
+| |--bin_value_0               100.00% (21760/1)              42 (coverage_tb.sv) { bins bin_value_0 = {0};      
+| |--bin_value_1               100.00% (20790/1)              43 (coverage_tb.sv) bins bin_value_1 = {1};        
+|--DATA_IN                     100.00% (7/7)                  46 (coverage_tb.sv) DATA_IN : coverpoint data_in  //8 bit 
+| |--bin_0                     100.00% (20394/1)              47 (coverage_tb.sv) { bins bin_0 = {[0:15]};       
+| |--bin_1                     100.00% (1399/1)               48 (coverage_tb.sv) bins bin_1 = {[16:31]};        
+| |--bin_2                     100.00% (1347/1)               49 (coverage_tb.sv) bins bin_2 = {[32:47]};        
+| |--bin_3                     100.00% (1311/1)               50 (coverage_tb.sv) bins bin_3 = {[48:63]};        
+| |--bin_4                     100.00% (4066/1)               51 (coverage_tb.sv) bins bin_4 = {[64:112]};       
+| |--bin_5                     100.00% (7811/1)               52 (coverage_tb.sv) bins bin_5 = {[113:127],[128:181]}; 
+| |--bin_6                     100.00% (3669/1)               53 (coverage_tb.sv) bins bin_6 = {[182:220],[221:225]}; 
+|--CROSS_COVERAGE              100.00% (14/14)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_0         100.00% (10752/1)              56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_1         100.00% (688/1)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_2         100.00% (685/1)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_3         100.00% (652/1)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_4         100.00% (2030/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_5         100.00% (3844/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_0,bin_6         100.00% (1840/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_0         100.00% (9642/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_1         100.00% (711/1)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_2         100.00% (662/1)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_3         100.00% (659/1)                56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_4         100.00% (2036/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_5         100.00% (3967/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+| |--bin_value_1,bin_6         100.00% (1829/1)               56 (coverage_tb.sv) CROSS_COVERAGE: cross MISO,DATA_IN; 
+

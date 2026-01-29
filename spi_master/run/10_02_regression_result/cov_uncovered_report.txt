@@ -1,0 +1,85 @@
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+<> User: vvtrainee20
+
+Host: compute-srv4.eda.atme.in
+
+Report date: Fri 10 Feb 2023 04:06:34 IST
+
+Report options: -detail -text -out cov_uncovered_report.txt
+
+Coverage database path: /home/vvtrainee20/Desktop/Yoganarasimha/spi_project/spi_master/run/cov_work/scope/cov_merged_output
+
+Coverage model files: /home/vvtrainee20/Desktop/Yoganarasimha/spi_project/spi_master/run/cov_work/scope/cov_merged_output/icc_448d051b_48cbd5f2.ucm
+
+Coverage data files: /home/vvtrainee20/Desktop/Yoganarasimha/spi_project/spi_master/run/cov_work/scope/cov_merged_output/icc_448d051b_48cbd5f2.ucd
+
+CCF files:  /home/sgeuser33/Documents/office/IP/SPI/spi master/run/cov_files/cov_cmd.cf
+    set_covergroup -new_instance_reporting
+    set_covergroup -per_instance_default_one
+    set_implicit_block_scoring -off
+    set_assign_scoring
+    set_expr_scoring -all
+    select_functional
+
+
+Coverage database date: Tue 13 Jun 2023 15:34:31 IST
+
+*** There were no refinement files applied ***
+
+# Note: A few exclude/unexclude commands were executed before 
+# generating the HTML report. Those commands, though considered 
+# while generating the report, are not listed here.
+
+ <>
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+
+Coverage Table Legend
+---------------------
+  EXCL       excluded using refinement rule
+  P-EXCL     excluded from parent
+  U-EXCL     excluded and unreachable by IEV
+  T-EXCL     excluded from type
+  S-EXCL     smart excluded using refinement rule
+  EXCL(S)    smart indirect excluded
+  EMPTY      all children are excluded
+  CONST      marked constant during simulation
+  IGN        marked ignored during simulation
+  UNG        marked ungradeable during simulation
+  DES        marked deselected during simulation
+  UNR        marked unreachable by IEV
+  UNG-Expr   expression marked ungradeable during simulation
+  UNG-Toggle toggle marked ungradeable during simulation
+
+
+Uncovered Block Detail Report, Instance Based
+=============================================
+
+Uncovered Expression Detail Report, Instance Based
+==================================================
+
+Expression coverage Table Legend
+---------------------
+  -      don't care
+  e      event for event-or expressions
+  O (odd), E (even), B (both), X (not scored),
+         I (marked ignore) for parity trees
+  Y (covered), N (not covered), C (constant), 
+  P (one or more inputs for this bit have been padded) for vector scoring, 
+  d=== , b=== shows which bit differs in vector scoring 
+  rval   Resulting value of the expression for coverage purposes given
+         the input values
+  <-n->  Shows the n-th term composition
+
+
+Uncovered Toggle Detail Report, Instance Based
+==============================================
+
+Uncovered Fsm Detail Report, Instance Based
+===========================================
+
+Uncovered Assertion Detail Report, Instance Based
+=================================================
+
+Uncovered CoverGroup Detail Report, Instance Based
+==================================================
+
